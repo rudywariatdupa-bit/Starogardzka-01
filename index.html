@@ -103,6 +103,9 @@ function escapeHtml(value) {
 
 loadDepartures();
 setInterval(loadDepartures, 15000);
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js");
+}
 </script>
 </body>
 </html>
